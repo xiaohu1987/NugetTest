@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 基本信息 -->
+    <TargetFrameworks>net8.0;net7.0;net6.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- NuGet 包信息 -->
+    <PackageId>NugetTest</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>xiaohu1987</Authors>
+    <Company>NugetTest</Company>
+    <Product>NugetTest</Product>
+    <Description>A powerful .NET utility library for common business operations.</Description>
+    <PackageProjectUrl>https://github.com/xiaohu1987/NugetTest</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/xiaohu1987/NugetTest</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageTags>utility;helper;extensions;.net;core</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+
+    <!-- 发布设置 -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+
+    <!-- 代码质量 -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+
+  <!-- 项目引用（根据需要添加） -->
+  <ItemGroup>
+    <!-- 例如: EPPlus for Excel, iTextSharp for PDF -->
+    <!-- <PackageReference Include="EPPlus" Version="7.0.0" /> -->
+  </ItemGroup>
+
+  <!-- 生成文档文件 -->
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
